@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GOXI MVP</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- DEBUG/HUD À ESQ -->
+      <aside id="hud">
+        <h3>GOXI • Debug</h3>
+        <ul id="debugMetrics"></ul>
+        <div id="lastEvent">—</div>
+        <p style="margin-top:10px;color:#777;font-size:12px">
+          Roda com o scroll • Enter executa ação (pág. 2–9)
+        </p>
+      </aside>
+
+      <!-- VIEWPORT (ECRÃ DO GOXI) -->
+      <main id="viewport" data-screen="#1">
+        <!-- #1 – Cara -->
+        <section class="screen active" data-screen="1" data-action="">
+          <div class="face face-xl" id="goxiFace">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="hint">Scroll para navegar</div>
+        </section>
+
+        <!-- Template de página de ação: face pequena + ícone + 5 métricas -->
+        <!-- #2 – Comida -->
+        <section class="screen" data-screen="2" data-action="feed">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/2.png" alt="Feed" />
+            <span>Feed</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #3 – Bebida -->
+        <section class="screen" data-screen="3" data-action="hydrate">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/3.png" alt="Hydration" />
+            <span>Hydration</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #4 – Brincar -->
+        <section class="screen" data-screen="4" data-action="play">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/4.png" alt="Play" />
+            <span>Play</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #5 – Banho -->
+        <section class="screen" data-screen="5" data-action="bath">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/5.png" alt="Bath" />
+            <span>Bath</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #6 – Med -->
+        <section class="screen" data-screen="6" data-action="med">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/6.png" alt="Med" />
+            <span>Med</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #7 – Treinar -->
+        <section class="screen" data-screen="7" data-action="train">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/7.png" alt="Treinar" />
+            <span>Treinar</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #8 – Necessidades -->
+        <section class="screen" data-screen="8" data-action="needs">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/8.png" alt="Necessidades" />
+            <span>Necessidades</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+
+        <!-- #9 – Abraço -->
+        <section class="screen" data-screen="9" data-action="hug">
+          <div class="face face-sm">
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="eye"><i class="pupil"></i></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="actionIcon pulsate">
+            <img src="/assets/9.png" alt="Hug" />
+            <span>Hug</span>
+          </div>
+          <div class="metrics">
+            <div class="ring" data-key="happiness"></div>
+            <div class="ring" data-key="health"></div>
+            <div class="ring" data-key="energy"></div>
+            <div class="ring" data-key="clean"></div>
+            <div class="ring" data-key="anxiety"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
